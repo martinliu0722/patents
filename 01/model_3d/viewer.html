@@ -1,0 +1,184 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分流器协同冷却装置 · 交互装配图</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px "Microsoft YaHei UI","PingFang SC",sans-serif;color:#1a3446;background:#f5f8fa;overflow:hidden;--teal:#096960}
+button{font:inherit;color:inherit;cursor:pointer;background:transparent;border:0;white-space:nowrap}button:hover{background:#e6f1f0}button:focus-visible{outline:2px solid #138d83}header{height:78px;padding:0 29px;display:flex;align-items:center;justify-content:space-between;background:white;border-bottom:1px solid #dde6eb}header p{margin:3px 0 0;font-size:12px;color:#657d8c;letter-spacing:.65px}h1{font-size:21px;margin:0;font-weight:650}nav{display:flex;gap:3px;overflow:auto}nav button{padding:10px 13px;font-size:14px;border-radius:7px}nav button.active{color:white;background:var(--teal);font-weight:bold}
+main{height:calc(100dvh - 78px);display:flex}#stage{flex:1;position:relative;min-width:0;overflow:hidden;background:radial-gradient(ellipse at 46% 40%,#fff,#f1f5f8 80%)}canvas{display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+aside{width:282px;overflow:auto;background:white;border-left:1px solid #dce5eb;padding:24px 19px;display:flex;flex-direction:column;gap:14px}
+.line{display:flex;align-items:center;justify-content:space-between}h2{font-size:15px;margin:0;font-weight:650}.line button,.line b{font-size:13px;color:var(--teal);padding:5px 7px;border-radius:5px}input{width:100%;accent-color:var(--teal);cursor:pointer}#layers{display:flex;flex-flow:column;gap:1px}#layers button{display:flex;gap:11px;padding:9px 6px;border-radius:6px;align-items:center;text-align:left;font-size:14px}
+.dot{display:inline-block;width:12px;height:12px;border:1px solid #10253625;border-radius:4px}.code{font:13px Consolas;color:#5d788c;width:19px}.eye{margin-left:auto;width:17px;height:17px;color:#4a6979}.off{opacity:.42}.off .eye{color:#7a8c96}
+#caption{border-top:1px solid #e0e8ec;padding-top:17px;line-height:1.85;font-size:13px;color:#4f6475}#caption b{font-size:15px;color:#0a645f;display:block;margin-bottom:5px}
+#label{position:absolute;top:23px;left:30px;pointer-events:none;font-size:14px;display:flex;align-items:center;gap:10px;font-weight:bold;background:#ffffffcf;padding:6px 9px;border-radius:5px}#label span{font:600 13px Consolas;letter-spacing:1px;color:#00776f;border-right:1px solid #a9bbc5;padding-right:12px}
+#bar{display:flex;position:absolute;bottom:23px;right:25px;background:#ffffffed;border:1px solid #d5e1e8;border-radius:10px;box-shadow:0 4px 18px #15344709;overflow:hidden}#bar button{padding:9px 14px;font-size:14px}#bar button+button{border-left:1px solid #e8edef}#hint{position:absolute;left:26px;bottom:26px;color:#425e6e;border-radius:5px;padding:6px 8px;background:#ffffffcc;font-size:13px;pointer-events:none}
+#tip{position:absolute;display:none;pointer-events:none;background:#152d40ed;border-radius:6px;color:white;padding:7px 12px;font-size:13px}#err{padding:50px;font-size:17px;color:#724115}#err[hidden]{display:none}#mini{display:none}
+@media(max-width:1200px){header{flex-direction:column;height:104px;gap:9px;align-items:flex-start;padding:14px 18px 4px}header p{display:none}nav{width:100%}main{height:calc(100dvh - 104px)}aside{width:238px;padding:16px 12px}#hint{display:none}nav button{padding:9px 12px}}
+@media(max-width:780px){h1{font-size:18px}aside{display:none;position:absolute;right:0;height:calc(100dvh - 104px);z-index:4;box-shadow:0 0 12px #0002}aside.show{display:flex}#mini{display:block;position:absolute;right:10px;top:10px;padding:8px 12px;color:#096960;border:1px solid #afc8cb;background:#fff;border-radius:6px}#bar{right:10px;bottom:15px}#label{left:15px;top:18px}}
+</style></head><body>
+<header><div><h1>分流器协同冷却装置</h1><p>R134a 直冷支路　/　PCB 紧贴式装配</p></div><nav></nav><button id="mini">图层</button></header>
+<main><div id="stage"><div id="label"></div><svg id="leaders" width="100%" height="100%" style="position:absolute;left:0;top:0;pointer-events:none"></svg><div id="hint">拖动旋转　·　滚轮缩放　·　右键平移</div>
+<div id="bar"><button id="minus" aria-label="缩小">−</button><button id="plus" aria-label="放大">＋</button><button id="rotate">自动旋转</button><button id="reset">复位</button></div>
+<div id="tip"></div><div id="err">正在载入模型。若无法显示，请使用支持 WebGL 的浏览器打开。</div></div>
+<aside><div class="line"><h2>装配分解</h2><b id="percent">0%</b></div><input id="range" type="range" min="0" max="100" step="1" value="0" aria-label="装配分解">
+<div class="line"><h2>零件可见性</h2><button id="all">全部显示</button></div><div id="layers"></div><div id="caption"></div></aside></main>
+<script>/* __LICENSE__ */
+__THREE__
+</script>
+<script>
+const $=s=>document.querySelector(s);
+const items=__MESH__;
+const layers={
+arm:['60','绕边导热件','#EEA934',110],
+pcb:['20','采样 PCB','#086556',89],
+film:['24','贴合膜与采样点','#F8CB68',78],
+shunt:['10','分流器','#DA8349',64],
+pad:['40','绝缘导热层','#94D4D5',49],
+sink:['31','微通道底板','#B3C5D3',33],
+jet:['32','射流板','#61ACB6',17],
+base:['33','歧管与管接头','#819BAD',0],
+reg:['52','节流片与支承环','#E6A43A',-9],
+plug:['53','检修盖与密封圈','#798B9A',-14],
+fix:['70','压紧组件','#364A60',82]};
+const modes=[
+['总装','整机轴测图','分流器夹在采样 PCB 与冷板之间。金色导热件从冷板外缘绕到板上，仅接触发热器件。蓝环为制冷剂入口，红环为出口。',null,.47,.56,[0,0,11],0,0],
+['爆炸图','总装分解','沿高度方向依次展开。压紧件向外侧移开，露出分流器边缘。拖动分解滑块可以查看各层如何合拢。',null,.40,.25,[0,0,60],0,1],
+['紧贴界面','采样连接局部','隐藏 PCB 后可见绝缘贴合膜 24。两处开窗 25 分别露出采样点 21，落在合金带 11 两侧的铜端子上。',['shunt','film'],.15,1.15,[0,0,17.6],47,0],
+['绕边导热','B–B 横剖面 · 从右侧观察','导热件 60 从冷板干侧向上延伸，经绝缘导热垫 61 接触器件 22。另一侧的温度补偿器件 23 保持独立。',['arm','pcb','shunt','film','pad','sink','jet','base'],Math.PI/2,0,[12,0,12],60,0],
+['歧管','歧管上表面 · 局部','下方供液总腔 333 接三条渐缩供液槽 331。每条供液槽两侧各有一条渐扩回流槽 332，通往上方回流总腔 334。',['base','reg','plug'],0,1.41,[0,0,7.6],50,0],
+['射流板','狭缝与回流窗 · 局部','三组开口沿横向排列。每组中间为 0.30 mm 射流缝 321，两侧各设一条 0.40 mm 回流窗 322。',['jet'],.08,1.20,[0,0,8.5],31,0],
+['微通道','底板仰视 · 局部','槽口朝下，与射流板相接。三列各 30 条短槽 311，沿电流方向延伸。射流自槽中央进入，分向两端的回流窗。',['sink'],.04,-1.24,[0,0,9],31,0],
+['节流片','歧管底面 · 检修分解','从歧管底部观察，两侧入口各设一片可换节流片 52。分解后可看到支承环 54、检修盖 53 和密封圈 55。中间支路直通。',['base','reg','plug'],.32,-.85,[0,-15.35,-1],23,.72],
+['射流剖面','A–A 纵剖面 · 三组射流','沿一排短槽剖开。蓝色箭头表示制冷剂经狭缝向上射入短槽，分向左右后从两侧回流窗向下排出。箭头仅表示流向。',['base','jet','sink','pad','shunt','pcb','film'],0,0,[0,.4,12.6],17,0]
+];
+const stage=$('#stage'),scene=new THREE.Scene(),cam=new THREE.OrthographicCamera(-1,1,1,-1,.5,1300);
+const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});
+renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+stage.prepend(renderer.domElement);$('#err').hidden=true;
+const cv=renderer.domElement,V=THREE.Vector3;
+cam.up.set(0,0,1);
+scene.add(new THREE.HemisphereLight(0xf5fbff,0xe0efff,1.83));
+function sun(x,y,z,h,c,shadow=false){
+ let d=new THREE.DirectionalLight(c,h);d.position.set(x,y,z);scene.add(d);
+ if(shadow){d.castShadow=true;d.shadow.mapSize.set(2048,2048);Object.assign(d.shadow.camera,{left:-106,right:106,top:106,bottom:-106,near:3,far:680});d.shadow.normalBias=.035;d.shadow.bias=-.00006;}return d}
+const key=sun(-95,-155,320,2.14,0xfff7ec,true);sun(160,135,100,1.23,0xd2e6ff);sun(30,-60,-130,1.3,0xf7fcff);
+let objects={},buttons={},active=0,az,el,ctr,zoom,span,w,h,factor=0,spin=false;
+const eye=v=>'<svg class="eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12 Q12 -2 22 12 Q12 26 2 12Z"/><circle cx="12" cy="12" r="3"/>'+(v?'':'<path d="M2 2L22 22"/>')+'</svg>';
+function visible(g,v){objects[g].visible=v;let b=buttons[g];b.classList.toggle('off',!v);b.setAttribute('aria-pressed',v);b.lastElementChild.outerHTML=eye(v)}
+for(let [g,[id,title,col]] of Object.entries(layers)){
+ let o=objects[g]=new THREE.Group();scene.add(o);
+ let b=buttons[g]=document.createElement('button');b.innerHTML='<i class="dot" style="background:'+col+'"></i><span class="code">'+id+'</span>'+title+eye(true);
+ b.onclick=()=>{visible(g,!o.visible);draw()};$('#layers').appendChild(b);
+}
+const pick=[];
+for(let p of items){
+ let geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(p.v,3));geo.setIndex(p.i);geo.computeVertexNormals();
+ let tint=!p.section&&!p.longitudinal&&(p.g==='sink'||p.name.startsWith('33 '));
+ if(tint){
+ let colors=[];for(let i=0;i<p.v.length;i+=3){
+ let x=p.v[i],y=p.v[i+1],z=p.v[i+2],inner=p.g==='sink'?z>9.01&&z<10&&Math.abs(x)<8:Math.abs(x)<16.1&&Math.abs(y)<21&&z>3&&z<7.99;
+ let shade=inner?.38:1;colors.push(shade,shade,shade)
+ }
+ geo.setAttribute('color',new THREE.Float32BufferAttribute(colors,3))
+ }
+ let obj=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({vertexColors:tint,color:p.color,metalness:p.metal*.70,roughness:.44}));
+ obj.castShadow=obj.receiveShadow=true;objects[p.g].add(obj);obj.userData=p;pick.push(obj);
+ let edges=new THREE.LineSegments(new THREE.EdgesGeometry(geo,29),new THREE.LineBasicMaterial({color:0x193046,transparent:true,opacity:.23}));obj.add(edges)
+}
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(800,800),new THREE.ShadowMaterial({opacity:.085}));floor.receiveShadow=true;scene.add(floor);
+function draw(){
+ let s=span/(zoom*2);
+ cam.left=-s*w/h;cam.right=-cam.left;cam.top=s;cam.bottom=-s;cam.updateProjectionMatrix();
+ cam.position.copy(ctr).add(new V(Math.cos(el)*Math.sin(az),-Math.cos(el)*Math.cos(az),Math.sin(el)).multiplyScalar(420));cam.lookAt(ctr);
+ floor.visible=el>.1&&active<2&&factor<.2;floor.position.z=-.22-14*factor;
+ renderer.render(scene,cam);annotate()
+}
+function annotate(){
+ const svg=$('#leaders');svg.innerHTML='';
+ if(active===8&&az===0&&el===0&&zoom===1&&ctr.x===0&&ctr.z===12.6&&w>540){
+ const u=h/span,Y=z=>h/2+(12.6-z)*u,X=x=>w/2+x*u;
+ const label=(x,z,t,c='#1a364a')=>svg.innerHTML+='<text x="'+X(x)+'" y="'+(Y(z)+5)+'" text-anchor="middle" font-size="14" fill="'+c+'">'+t+'</text>';
+ if(objects.shunt.visible){label(0,15.2,'11  合金带','#fff');label(-6.1,15.2,'12  铜端子','#fff');label(6.1,15.2,'13  铜端子','#fff')}
+ if(w>860){if(objects.sink.visible)label(0,10.9,'31  微通道底板');if(objects.jet.visible)label(-8.8,8.5,'32  射流板','#fff');if(objects.base.visible)label(-8.8,6.35,'33  歧管','#fff')}if(objects.pad.visible)label(0,12.62,'41  陶瓷片');
+ if(objects.film.visible){for(let xx of [-6,6]){label(xx,16.55,'21  采样点','#fff');svg.innerHTML+='<path d="M'+X(xx)+' '+Y(16.85)+' V'+Y(17.65)+'" stroke="#fff"/><circle cx="'+X(xx)+'" cy="'+Y(17.65)+'" r="2.5" fill="white"/>'}}
+ if(objects.pcb.visible)label(0,18.5,'20  采样 PCB','#fff');
+ if(objects.sink.visible&&objects.jet.visible&&objects.base.visible){
+ svg.innerHTML+='<defs><marker id="arr" markerWidth="4.5" markerHeight="4.5" refX="3.8" refY="2.3" orient="auto"><path d="M0 0 L4.5 2.3 L0 4.5Z" fill="#0065ae"/></marker></defs>';
+ for(let x of [-5,0,5]){
+ for(let dir of [-1,1]){
+ let a=X(x),b=X(x+dir*1.4);
+ svg.innerHTML+='<path d="M'+a+' '+Y(7.32)+' V'+Y(9.34)+' H'+b+' V'+Y(7.32)+'" stroke="#0065ae" stroke-width="2" fill="none" marker-end="url(#arr)"/>'
+ }
+ svg.innerHTML+='<path d="M'+X(x)+' '+Y(7.34)+' V'+Y(8.7)+'" stroke="#0065ae" stroke-width="2" marker-end="url(#arr)"/>'
+ label(x,6.35,x===0?'中央射流':'辅助射流','#fff')
+ }
+ }return}
+ if(active===3&&el===0&&az===Math.PI/2&&zoom===1&&ctr.y===0&&ctr.z===12&&w>550){
+ for(let [g,y,z,t,shift,row] of [['pcb',-10.6,19.85,'23  温度补偿器件',-46,0],['pcb',10.6,20.2,'22  发热器件',-27,0],['arm',23,23,'60  绕边导热件',23,1],['film',-4,17.66,'24  贴合膜',-12,1]]){
+ if(!objects[g].visible)continue;
+ let pos=new V(12,y,z).project(cam),a=(1+pos.x)*w/2,b=(1-pos.y)*h/2,u=a+shift,v=(h/2-15*h/span)-row*46;
+ svg.innerHTML+='<path d="M'+a+' '+b+' V'+(v+26)+' L'+u+' '+(v+7)+'" stroke="#3b576a" fill="none"/><circle cx="'+a+'" cy="'+b+'" r="3.2" fill="#14364c" stroke="#fff"/><text x="'+u+'" y="'+v+'" text-anchor="middle" font-size="14" fill="#193c51">'+t+'</text>'
+ }return}
+ if(active>1||factor<.94||w<720||Math.abs(az-.40)>.045||Math.abs(el-.25)>.035||zoom!==1||Math.abs(ctr.x)>.1||Math.abs(ctr.y)>.1)return;
+ const coords=[
+ ['arm',12,9,23,1],['pcb',-34,-5,18.5,-1],['film',32,-7,17.7,1],
+ ['shunt',-56,-8,16,-1],['pad',39,0,12.5,1],['sink',-40,-12,11,-1],
+ ['jet',40,-12,8.5,1],['base',-39,-19,6,-1],['reg',5,-15,3.8,1]];
+ for(let [g,x,y,z,sign] of coords){
+ if(!objects[g].visible)continue;
+ let pos=new V(x,y,z+layers[g][3]*factor).project(cam);
+ let a=(1+pos.x)*w/2,b=(1-pos.y)*h/2,tx=sign<0?29:w-29,ty=b+(g==='film'?8:g==='arm'?-5:0);
+ let end=tx-sign*122;
+ if((end-a)*sign<8) continue;
+ svg.innerHTML+='<path d="M'+a+' '+b+' L'+(a+sign*22)+' '+ty+' H'+end+'" stroke="#577286" fill="none"/><circle cx="'+a+'" cy="'+b+'" r="3.5" fill="#21465b" stroke="#fff"/><text x="'+tx+'" y="'+(ty+5)+'" text-anchor="'+(sign<0?'start':'end')+'" font-size="14" fill="#193c51">'+layers[g][0]+'  '+layers[g][1]+'</text>';
+ }
+}
+function spread(n){
+ factor=n;
+ for(let [g,o] of Object.entries(objects)){o.position.set(0,0,layers[g][3]*n);if(g==='fix')o.traverse(m=>{if(!m.geometry)return;let a=m.geometry.attributes.position;if(!m.ori)m.ori=a.array.slice();for(let k=1;k<a.array.length;k+=3)a.array[k]=m.ori[k]+Math.sign(m.ori[k])*15*n;a.needsUpdate=true;m.geometry.computeBoundingSphere()})}
+ $('#range').value=n*100;$('#percent').textContent=Math.round(n*100)+'%';
+ if(active<2){ctr.z=11+49*n;span=Math.max(143*h/w,90+91*n,161*n*h/w)}
+ else if(active===7){ctr.z=1-5*n}
+ draw()
+}
+function fit(){
+ w=stage.clientWidth;h=stage.clientHeight;renderer.setSize(w,h);
+ let base=modes[active][7];span=base?Math.max(base,(active===3?73:active===8?21:base)*h/w):Math.max(135*h/w,94+87*factor);spread(factor)
+}
+function loadMode(k){
+ active=k;let [t,name,txt,show,a,e,c,sz,n]=modes[k];az=a;el=e;ctr=new V(...c);zoom=1;factor=n;
+ for(let g in objects)visible(g,!show||show.includes(g));for(let obj of pick)obj.visible=(k===3?!!obj.userData.section:k===8?!!obj.userData.longitudinal:!(obj.userData.section||obj.userData.longitudinal));
+ document.querySelectorAll('nav button').forEach((b,j)=>b.classList.toggle('active',j===k));
+ $('#caption').innerHTML='<b>'+name+'</b>'+txt;$('#label').innerHTML='<span>0'+(k+1)+'</span>'+name;
+ if(spin)$('#rotate').click();$('#tip').style.display='none';$('aside').classList.remove('show');fit()
+}
+modes.forEach(([t],k)=>{let b=document.createElement('button');b.innerText=t;b.onclick=()=>loadMode(k);$('nav').appendChild(b)});
+$('#range').oninput=e=>{let v=+e.target.value/100;if(active>1&&active!==7)loadMode(1);spread(v)};
+$('#all').onclick=()=>{if(active>1)loadMode(0);for(let g in objects)visible(g,true);draw()};
+$('#reset').onclick=()=>loadMode(active);
+$('#mini').onclick=()=>$('aside').classList.toggle('show');
+function scale(n){zoom=Math.max(.2,Math.min(26,zoom*n));draw()}
+$('#plus').onclick=()=>scale(1.22);$('#minus').onclick=()=>scale(1/1.22);
+function run(){if(!spin)return;az+=.005;draw();requestAnimationFrame(run)}
+$('#rotate').onclick=()=>{spin=!spin;$('#rotate').innerText=spin?'暂停旋转':'自动旋转';if(spin)run()};
+const ray=new THREE.Raycaster(),tip=$('#tip');
+const details={'22':'发热器件','23':'温度补偿器件','11':'合金带','12':'左铜端子','13':'右铜端子','21':'采样连接点','24':'绝缘贴合膜','41':'氮化铝陶瓷片','42':'柔性导热片','43':'绝缘底膜','61':'器件侧绝缘导热垫','52':'节流片','54':'支承环','55':'密封圈','53':'检修盖','71':'限位套筒','72':'绝缘支承框','70':'共用紧固件','IN':'制冷剂入口','OUT':'制冷剂出口'};
+let pointers=new Map();const dist=()=>{let [a,b]=[...pointers.values()];return Math.hypot(a.x-b.x,a.y-b.y)};
+cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});tip.style.display='none';$('aside').classList.remove('show')};
+cv.onpointermove=e=>{
+ let prev=pointers.get(e.pointerId),x=e.clientX,y=e.clientY;
+ if(!prev){
+ let r=cv.getBoundingClientRect();x-=r.left;y-=r.top;ray.setFromCamera({x:x/w*2-1,y:1-y/h*2},cam);
+ let hit=ray.intersectObjects(pick.filter(o=>o.parent.visible&&o.visible),false)[0];tip.style.display=hit?'block':'none';
+ if(hit){let p=hit.object.userData,tag=p.name.split(' ')[0];tip.innerText=details[tag]?tag+'  '+details[tag]:layers[p.g][0]+'  '+layers[p.g][1];tip.style.left=Math.max(4,Math.min(w-tip.offsetWidth-6,x+15))+'px';tip.style.top=Math.max(3,y-39)+'px'}return}
+ let dx=x-prev.x,dy=y-prev.y,d=pointers.size===2?dist():0;pointers.set(e.pointerId,{x,y});
+ if(d>0)scale(dist()/d);
+ if(e.buttons===2||e.shiftKey||d>0){
+ let u=span/h/zoom*(d?.5:1);ctr.addScaledVector(new V().setFromMatrixColumn(cam.matrixWorld,0),-dx*u).addScaledVector(new V().setFromMatrixColumn(cam.matrixWorld,1),dy*u)
+ }else{az-=dx*.009;el=Math.max(-1.567,Math.min(1.567,el+dy*.009))}
+ draw()
+};
+cv.onpointerup=cv.onpointercancel=e=>pointers.delete(e.pointerId);
+cv.onpointerleave=()=>tip.style.display='none';cv.oncontextmenu=e=>e.preventDefault();
+cv.onwheel=e=>{e.preventDefault();let q=cv.getBoundingClientRect(),u=(e.clientX-q.left)/w*2-1,v=1-(e.clientY-q.top)/h*2;let a=new V(u,v,0).unproject(cam);scale(Math.exp(-e.deltaY*.00115));ctr.add(a.sub(new V(u,v,0).unproject(cam)));draw()};
+window.onresize=fit;loadMode(0);
+</script></body></html>
+

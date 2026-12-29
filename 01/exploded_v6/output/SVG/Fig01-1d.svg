@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 115" width="180mm" height="115mm"><rect width="180" height="115" fill="white"/>
+<g id="CUT" stroke="black" stroke-width="0.55" fill="none">
+<path d="M14.0000,60.8000 L14.0000,52.0000"/>
+<path d="M14.0000,52.0000 L14.7418,53.8573"/>
+<path d="M14.0000,52.0000 L13.2582,53.8573"/>
+<path d="M166.0000,60.8000 L166.0000,52.0000"/>
+<path d="M166.0000,52.0000 L166.7418,53.8573"/>
+<path d="M166.0000,52.0000 L165.2582,53.8573"/>
+</g>
+<g id="PART" stroke="black" stroke-width="0.42" fill="none">
+<path d="M16.5000,30.0000 L163.5000,30.0000"/>
+<path d="M163.5000,30.0000 L163.5000,93.0000"/>
+<path d="M163.5000,93.0000 L16.5000,93.0000"/>
+<path d="M16.5000,93.0000 L16.5000,30.0000"/>
+<path d="M83.0000,30.0000 L83.0000,93.0000"/>
+<path d="M97.0000,30.0000 L97.0000,93.0000"/>
+</g>
+<g id="DETAIL" stroke="black" stroke-width="0.28" fill="none">
+<path d="M78.4500,40.5000 L79.1500,40.5000"/>
+<path d="M79.1500,40.5000 L79.1500,82.5000"/>
+<path d="M79.1500,82.5000 L78.4500,82.5000"/>
+<path d="M78.4500,82.5000 L78.4500,40.5000"/>
+<path d="M80.9875,40.5000 L81.5125,40.5000"/>
+<path d="M81.5125,40.5000 L81.5125,82.5000"/>
+<path d="M81.5125,82.5000 L80.9875,82.5000"/>
+<path d="M80.9875,82.5000 L80.9875,40.5000"/>
+<path d="M83.3500,40.5000 L84.0500,40.5000"/>
+<path d="M84.0500,40.5000 L84.0500,82.5000"/>
+<path d="M84.0500,82.5000 L83.3500,82.5000"/>
+<path d="M83.3500,82.5000 L83.3500,40.5000"/>
+<path d="M87.2000,40.5000 L87.9000,40.5000"/>
+<path d="M87.9000,40.5000 L87.9000,82.5000"/>
+<path d="M87.9000,82.5000 L87.2000,82.5000"/>
+<path d="M87.2000,82.5000 L87.2000,40.5000"/>
+<path d="M89.7375,40.5000 L90.2625,40.5000"/>
+<path d="M90.2625,40.5000 L90.2625,82.5000"/>
+<path d="M90.2625,82.5000 L89.7375,82.5000"/>
+<path d="M89.7375,82.5000 L89.7375,40.5000"/>
+<path d="M92.1000,40.5000 L92.8000,40.5000"/>
+<path d="M92.8000,40.5000 L92.8000,82.5000"/>
+<path d="M92.8000,82.5000 L92.1000,82.5000"/>
+<path d="M92.1000,82.5000 L92.1000,40.5000"/>
+<path d="M95.9500,40.5000 L96.6500,40.5000"/>
+<path d="M96.6500,40.5000 L96.6500,82.5000"/>
+<path d="M96.6500,82.5000 L95.9500,82.5000"/>
+<path d="M95.9500,82.5000 L95.9500,40.5000"/>
+<path d="M98.4875,40.5000 L99.0125,40.5000"/>
+<path d="M99.0125,40.5000 L99.0125,82.5000"/>
+<path d="M99.0125,82.5000 L98.4875,82.5000"/>
+<path d="M98.4875,82.5000 L98.4875,40.5000"/>
+<path d="M100.8500,40.5000 L101.5500,40.5000"/>
+<path d="M101.5500,40.5000 L101.5500,82.5000"/>
+<path d="M101.5500,82.5000 L100.8500,82.5000"/>
+<path d="M100.8500,82.5000 L100.8500,40.5000"/>
+<path d="M2.0000,10.5000 L178.0000,10.5000"/>
+</g>
+<g id="HATCH" stroke="black" stroke-width="0.17" fill="none">
+</g>
+<g id="AXIS" stroke="black" stroke-width="0.19" fill="none">
+<path d="M14.0000,60.8000 L20.0000,60.8000"/>
+<path d="M21.7000,60.8000 L22.3000,60.8000"/>
+<path d="M24.0000,60.8000 L30.0000,60.8000"/>
+<path d="M31.7000,60.8000 L32.3000,60.8000"/>
+<path d="M34.0000,60.8000 L40.0000,60.8000"/>
+<path d="M41.7000,60.8000 L42.3000,60.8000"/>
+<path d="M44.0000,60.8000 L50.0000,60.8000"/>
+<path d="M51.7000,60.8000 L52.3000,60.8000"/>
+<path d="M54.0000,60.8000 L60.0000,60.8000"/>
+<path d="M61.7000,60.8000 L62.3000,60.8000"/>
+<path d="M64.0000,60.8000 L70.0000,60.8000"/>
+<path d="M71.7000,60.8000 L72.3000,60.8000"/>
+<path d="M74.0000,60.8000 L80.0000,60.8000"/>
+<path d="M81.7000,60.8000 L82.3000,60.8000"/>
+<path d="M84.0000,60.8000 L90.0000,60.8000"/>
+<path d="M91.7000,60.8000 L92.3000,60.8000"/>
+<path d="M94.0000,60.8000 L100.0000,60.8000"/>
+<path d="M101.7000,60.8000 L102.3000,60.8000"/>
+<path d="M104.0000,60.8000 L110.0000,60.8000"/>
+<path d="M111.7000,60.8000 L112.3000,60.8000"/>
+<path d="M114.0000,60.8000 L120.0000,60.8000"/>
+<path d="M121.7000,60.8000 L122.3000,60.8000"/>
+<path d="M124.0000,60.8000 L130.0000,60.8000"/>
+<path d="M131.7000,60.8000 L132.3000,60.8000"/>
+<path d="M134.0000,60.8000 L140.0000,60.8000"/>
+<path d="M141.7000,60.8000 L142.3000,60.8000"/>
+<path d="M144.0000,60.8000 L150.0000,60.8000"/>
+<path d="M151.7000,60.8000 L152.3000,60.8000"/>
+<path d="M154.0000,60.8000 L160.0000,60.8000"/>
+<path d="M161.7000,60.8000 L162.3000,60.8000"/>
+<path d="M164.0000,60.8000 L166.0000,60.8000"/>
+<path d="M2.0000,105.0000 L178.0000,105.0000"/>
+</g>
+<g id="FLOW" stroke="black" stroke-width="0.38" fill="none">
+<path d="M29.0000,79.0000 L48.0000,79.0000"/>
+<path d="M48.0000,79.0000 L46.1427,79.7418"/>
+<path d="M48.0000,79.0000 L46.1427,78.2582"/>
+<path d="M29.0000,79.0000 L29.0000,71.0000"/>
+<path d="M29.0000,71.0000 L29.7418,72.8573"/>
+<path d="M29.0000,71.0000 L28.2582,72.8573"/>
+<path d="M63.0000,85.0000 L74.0000,85.0000"/>
+<path d="M74.0000,85.0000 L72.1427,85.7418"/>
+<path d="M74.0000,85.0000 L72.1427,84.2582"/>
+</g>
+<g id="MARK" stroke="black" stroke-width="0.24" fill="none">
+<path d="M16.5000,29.0000 L16.5000,20.0000"/>
+<path d="M163.5000,29.0000 L163.5000,20.0000"/>
+<path d="M89.0000,21.0000 L16.5000,21.0000"/>
+<path d="M16.5000,21.0000 L18.0323,20.3880"/>
+<path d="M16.5000,21.0000 L18.0323,21.6120"/>
+<path d="M91.0000,21.0000 L163.5000,21.0000"/>
+<path d="M163.5000,21.0000 L161.9677,21.6120"/>
+<path d="M163.5000,21.0000 L161.9677,20.3880"/>
+<path d="M89.0000,21.0000 L91.0000,21.0000"/>
+<path d="M83.0000,94.0000 L83.0000,101.0000"/>
+<path d="M97.0000,94.0000 L97.0000,101.0000"/>
+<path d="M89.0000,100.0000 L83.0000,100.0000"/>
+<path d="M83.0000,100.0000 L84.5323,99.3880"/>
+<path d="M83.0000,100.0000 L84.5323,100.6120"/>
+<path d="M91.0000,100.0000 L97.0000,100.0000"/>
+<path d="M97.0000,100.0000 L95.4677,100.6120"/>
+<path d="M97.0000,100.0000 L95.4677,99.3880"/>
+<path d="M89.0000,100.0000 L91.0000,100.0000"/>
+<path d="M164.0000,30.0000 L173.0000,30.0000"/>
+<path d="M164.0000,93.0000 L173.0000,93.0000"/>
+<path d="M171.0000,57.0000 L171.0000,30.0000"/>
+<path d="M171.0000,30.0000 L171.7418,31.8573"/>
+<path d="M171.0000,30.0000 L170.2582,31.8573"/>
+<path d="M171.0000,66.0000 L171.0000,93.0000"/>
+<path d="M171.0000,93.0000 L170.2582,91.1427"/>
+<path d="M171.0000,93.0000 L171.7418,91.1427"/>
+<path d="M64.3000,26.0000 L68.0000,26.0000"/>
+<path d="M68.0000,26.0000 L83.0000,31.0000"/>
+<circle cx="83" cy="31" r="0.43"/>
+<path d="M115.7000,26.0000 L112.0000,26.0000"/>
+<path d="M112.0000,26.0000 L97.0000,31.0000"/>
+<circle cx="97" cy="31" r="0.43"/>
+<path d="M60.3000,51.0000 L64.0000,51.0000"/>
+<path d="M64.0000,51.0000 L81.2500,55.0000"/>
+<circle cx="81.25" cy="55" r="0.43"/>
+<path d="M118.7000,69.0000 L115.0000,69.0000"/>
+<path d="M115.0000,69.0000 L101.2000,65.0000"/>
+<circle cx="101.2" cy="65" r="0.43"/>
+</g>
+<g id="TEXT" stroke="black" stroke-width="0.28" fill="none">
+<text font-family="Arial,SimHei,sans-serif" font-size="4.35" text-anchor="middle" stroke="none" fill="black" x="44" y="37.479">12</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="4.35" text-anchor="middle" stroke="none" fill="black" x="90" y="37.479">11</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="4.35" text-anchor="middle" stroke="none" fill="black" x="136" y="37.479">13</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="3.9" text-anchor="middle" stroke="none" fill="black" x="90.0" y="19.526">84</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="3.9" text-anchor="middle" stroke="none" fill="black" x="90.0" y="98.526">8</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="3.8" text-anchor="middle" stroke="none" fill="black" x="171" y="62.792">36</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="4.35" text-anchor="middle" stroke="none" fill="black" x="60" y="27.479">14</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="4.35" text-anchor="middle" stroke="none" fill="black" x="120" y="27.479">15</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="4.35" text-anchor="middle" stroke="none" fill="black" x="56" y="52.479">321</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="4.35" text-anchor="middle" stroke="none" fill="black" x="123" y="70.479">322</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="4.35" text-anchor="middle" stroke="none" fill="black" x="52" y="80.479">X</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="4.35" text-anchor="middle" stroke="none" fill="black" x="29" y="68.479">Y</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="4.35" text-anchor="middle" stroke="none" fill="black" x="14" y="49.479">A</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="4.35" text-anchor="middle" stroke="none" fill="black" x="166" y="49.479">A</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="3.7" text-anchor="middle" stroke="none" fill="black" x="56" y="86.258">电流</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="4.9" text-anchor="middle" stroke="none" fill="black" x="32.400000000000006" y="6.966">图1-1(d)    接触面与缝窗</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="3.9" text-anchor="middle" stroke="none" fill="black" x="155.55" y="6.8260000000000005">沿用图1-1(c)的俯视方向</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="3.65" text-anchor="middle" stroke="none" fill="black" x="90" y="111.241">移去 PCB 和膜24，叠加射流板开口。A-A 穿过同一排短槽，局部剖视见图5。</text>
+</g>
+</svg>

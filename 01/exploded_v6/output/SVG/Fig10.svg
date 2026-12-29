@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 108" width="180mm" height="108mm"><rect width="180" height="108" fill="white"/>
+<g id="CUT" stroke="black" stroke-width="0.55" fill="none">
+</g>
+<g id="PART" stroke="black" stroke-width="0.42" fill="none">
+<circle cx="22" cy="53" r="10"/>
+<path d="M16.0000,58.0000 L22.0000,45.0000"/>
+<path d="M22.0000,45.0000 L28.0000,58.0000"/>
+<path d="M28.0000,58.0000 L16.0000,58.0000"/>
+<path d="M22.0000,43.0000 L22.0000,25.0000"/>
+<path d="M22.0000,25.0000 L54.0000,25.0000"/>
+<path d="M54.0000,18.0000 L93.0000,18.0000"/>
+<path d="M93.0000,18.0000 L93.0000,32.0000"/>
+<path d="M93.0000,32.0000 L54.0000,32.0000"/>
+<path d="M54.0000,32.0000 L54.0000,18.0000"/>
+<path d="M54.0000,25.0000 L61.0000,25.0000"/>
+<path d="M61.0000,25.0000 L65.0000,21.0000"/>
+<path d="M65.0000,21.0000 L71.0000,29.0000"/>
+<path d="M71.0000,29.0000 L77.0000,21.0000"/>
+<path d="M77.0000,21.0000 L83.0000,29.0000"/>
+<path d="M83.0000,29.0000 L87.0000,25.0000"/>
+<path d="M87.0000,25.0000 L93.0000,25.0000"/>
+<path d="M93.0000,25.0000 L150.0000,25.0000"/>
+<path d="M150.0000,25.0000 L150.0000,45.0000"/>
+<path d="M108.0000,25.0000 L108.0000,45.0000"/>
+<circle cx="108" cy="25" r="0.8"/>
+<path d="M102.0000,45.0000 L114.0000,45.0000"/>
+<path d="M114.0000,45.0000 L102.0000,55.0000"/>
+<path d="M102.0000,55.0000 L114.0000,55.0000"/>
+<path d="M114.0000,55.0000 L102.0000,45.0000"/>
+<path d="M91.0000,63.0000 L125.0000,63.0000"/>
+<path d="M125.0000,63.0000 L125.0000,76.0000"/>
+<path d="M125.0000,76.0000 L91.0000,76.0000"/>
+<path d="M91.0000,76.0000 L91.0000,63.0000"/>
+<path d="M108.0000,76.0000 L108.0000,87.0000"/>
+<path d="M144.0000,45.0000 L156.0000,45.0000"/>
+<path d="M156.0000,45.0000 L144.0000,55.0000"/>
+<path d="M144.0000,55.0000 L156.0000,55.0000"/>
+<path d="M156.0000,55.0000 L144.0000,45.0000"/>
+<path d="M133.0000,63.0000 L167.0000,63.0000"/>
+<path d="M167.0000,63.0000 L167.0000,76.0000"/>
+<path d="M167.0000,76.0000 L133.0000,76.0000"/>
+<path d="M133.0000,76.0000 L133.0000,63.0000"/>
+<path d="M150.0000,76.0000 L150.0000,87.0000"/>
+<path d="M150.0000,87.0000 L22.0000,87.0000"/>
+<path d="M22.0000,87.0000 L22.0000,63.0000"/>
+<circle cx="108" cy="87" r="0.8"/>
+</g>
+<g id="DETAIL" stroke="black" stroke-width="0.28" fill="none">
+<path d="M97.0000,66.0000 L119.0000,66.0000"/>
+<path d="M97.0000,73.0000 L119.0000,73.0000"/>
+<path d="M2.0000,10.5000 L178.0000,10.5000"/>
+</g>
+<g id="HATCH" stroke="black" stroke-width="0.17" fill="none">
+</g>
+<g id="AXIS" stroke="black" stroke-width="0.19" fill="none">
+<path d="M2.0000,98.0000 L178.0000,98.0000"/>
+</g>
+<g id="FLOW" stroke="black" stroke-width="0.38" fill="none">
+<path d="M29.0000,25.0000 L47.0000,25.0000"/>
+<path d="M47.0000,25.0000 L45.1427,25.7418"/>
+<path d="M47.0000,25.0000 L45.1427,24.2582"/>
+<path d="M100.0000,25.0000 L116.0000,25.0000"/>
+<path d="M116.0000,25.0000 L114.1427,25.7418"/>
+<path d="M116.0000,25.0000 L114.1427,24.2582"/>
+<path d="M150.0000,31.0000 L150.0000,42.0000"/>
+<path d="M150.0000,42.0000 L149.2582,40.1427"/>
+<path d="M150.0000,42.0000 L150.7418,40.1427"/>
+<path d="M108.0000,55.0000 L108.0000,63.0000"/>
+<path d="M108.0000,63.0000 L107.2582,61.1427"/>
+<path d="M108.0000,63.0000 L108.7418,61.1427"/>
+<path d="M150.0000,55.0000 L150.0000,63.0000"/>
+<path d="M150.0000,63.0000 L149.2582,61.1427"/>
+<path d="M150.0000,63.0000 L150.7418,61.1427"/>
+<path d="M100.0000,66.0000 L100.0000,73.0000"/>
+<path d="M100.0000,73.0000 L99.4993,71.7463"/>
+<path d="M100.0000,73.0000 L100.5007,71.7463"/>
+<path d="M108.0000,66.0000 L108.0000,73.0000"/>
+<path d="M108.0000,73.0000 L107.4993,71.7463"/>
+<path d="M108.0000,73.0000 L108.5007,71.7463"/>
+<path d="M116.0000,66.0000 L116.0000,73.0000"/>
+<path d="M116.0000,73.0000 L115.4993,71.7463"/>
+<path d="M116.0000,73.0000 L116.5007,71.7463"/>
+<path d="M140.0000,87.0000 L123.0000,87.0000"/>
+<path d="M123.0000,87.0000 L124.8573,86.2582"/>
+<path d="M123.0000,87.0000 L124.8573,87.7418"/>
+<path d="M74.0000,87.0000 L42.0000,87.0000"/>
+<path d="M42.0000,87.0000 L43.8573,86.2582"/>
+<path d="M42.0000,87.0000 L43.8573,87.7418"/>
+<path d="M22.0000,83.0000 L22.0000,68.0000"/>
+<path d="M22.0000,68.0000 L22.7418,69.8573"/>
+<path d="M22.0000,68.0000 L21.2582,69.8573"/>
+</g>
+<g id="MARK" stroke="black" stroke-width="0.24" fill="none">
+</g>
+<g id="TEXT" stroke="black" stroke-width="0.28" fill="none">
+<text font-family="Arial,SimHei,sans-serif" font-size="4.35" text-anchor="middle" stroke="none" fill="black" x="8" y="54.479">81</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="4.35" text-anchor="middle" stroke="none" fill="black" x="73.5" y="38.479">82</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="4.35" text-anchor="middle" stroke="none" fill="black" x="120" y="51.479">80</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="4.35" text-anchor="middle" stroke="none" fill="black" x="162" y="51.479">83</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="4.35" text-anchor="middle" stroke="none" fill="black" x="150" y="70.979">84</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="4.35" text-anchor="middle" stroke="none" fill="black" x="85" y="70.979">30</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="3.7" text-anchor="middle" stroke="none" fill="black" x="99" y="60.258">IN</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="3.7" text-anchor="middle" stroke="none" fill="black" x="98" y="83.258">OUT</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="4.35" text-anchor="middle" stroke="none" fill="black" x="57" y="82.479">85</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="4.35" text-anchor="middle" stroke="none" fill="black" x="110" y="21.479">R134a</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="4.9" text-anchor="middle" stroke="none" fill="black" x="29.950000000000003" y="6.966">图10    制冷系统原理图</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="3.9" text-anchor="middle" stroke="none" fill="black" x="163.35" y="6.8260000000000005">制冷剂流向示意</text>
+<text font-family="Arial,SimHei,sans-serif" font-size="3.65" text-anchor="middle" stroke="none" fill="black" x="90" y="104.241">冷板30的进、出口对应图4的 IN、OUT。80 与 83 分别控制两条并联支路。</text>
+</g>
+</svg>

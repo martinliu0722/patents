@@ -1,0 +1,11 @@
+# Preserve source bytes, including CAD codepages and binary assets
+* -text
+*.docx binary
+*.pdf binary
+*.dwg binary
+*.dxf binary
+*.png binary
+*.glb binary
+*.step binary
+*.min.js -diff
+ShuntCooling.html -diff
